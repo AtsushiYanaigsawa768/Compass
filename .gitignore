@@ -1,0 +1,63 @@
+# === Rule 6: Large/generated data files ===
+# Downloaded PDF files
+*.pdf
+*.PDF
+
+# Scraped data files
+*.csv
+*.xlsx
+
+# Scraped data output folder
+scraped_data/
+
+# === Rule 5: Environment files ===
+# Python virtual environment folders
+venv/
+.venv/
+
+# === Caches ===
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# === OS-specific files ===
+# macOS
+.DS_Store
+# Windows reserved name artifact
+nul
+
+# === Tool/IDE directories ===
+.claude
+
+# === Logs ===
+logs/
+
+# === Download state ===
+.download_state.json
+
+# === Data directories ===
+manifests
+data
+
+# === Archived code ===
+# Note: _archived/ IS tracked in git (contains moved files via git mv)
+# Only ignore generated/temp content within it
+_archived/**/__pycache__/
+_archived/**/*.pyc
+
+*.json
+*.png
+*.jpg
+*.PDF
+*.pdf
+
+# Unignore evaluation datasets (JP_Harness bundled data)
+!eval/JP_Harness/jlm_fin_eval/datasets/**/*.json
+!eval/JP_Harness/jlm_fin_eval/datasets/**/*.xlsx
+
+# Unignore EDINET-Bench datasets
+!eval/EDINET_Bench/dataset/*.json
+
+_archived/
+
+v4-8b-decay2m-ipt_v3.1-instruct4
