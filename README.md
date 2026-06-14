@@ -9,6 +9,13 @@ This project was conducted as part of the free-form task of FT-LLM 2026.
 
 This research was carried out by [Atsushi Yanagisawa](https://atsushiyanaigsawa768.github.io/mysite/en/) and [Genshin Kakimoto](https://github.com/kakimoto0225).
 
+## 📄 Publication
+
+This work has been **accepted at the ICML 2026 Workshop on Continual Adaptation at Scale: Towards Sustainable AI (CATS)**.
+
+**Staged Continual Adaptation of Multimodal Foundation Models for Japanese Financial Documents**
+Genshin Kakimoto, Atsushi Yanagisawa (Kyoto University)
+
 For training results and detailed research findings, please refer to the blog posts below.
 
 - [HuggingFace Collection](https://huggingface.co/collections/Yana/compass)
@@ -231,6 +238,10 @@ python eval/gsm8k/eval_gsm8k.py \
 - **Dataset Caching**: Training scripts cache tokenized data as `.pkl` files. Delete cache if the dataset changes.
 - **Scraping**: Scraping scripts have built-in delays (0.5-1.0s). Do not reduce to avoid server overload. There may be Python syntax issues in these scripts.
 - **Development Environment**: Use `python` (not `python3`) as the primary command (Windows development environment).
+
+## Contributions
+
+Both authors jointly decided the overall research direction. Genshin Kakimoto led the Phase 2 dataset creation and fine-tuning; Atsushi Yanagisawa led all other experiments (Phase 1 & 3 datasets and fine-tuning), evaluation, and paper writing.
 
 ## License
 

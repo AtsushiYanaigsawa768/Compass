@@ -8,6 +8,13 @@
 
 この研究は、[栁澤篤](https://atsushiyanaigsawa768.github.io/mysite/ja/)と[柿本源心](https://github.com/kakimoto0225)の2人によって行われました。
 
+## 📄 論文採択情報
+
+本研究は、**ICML 2026 Workshop on Continual Adaptation at Scale: Towards Sustainable AI (CATS) に採択されました**。
+
+**Staged Continual Adaptation of Multimodal Foundation Models for Japanese Financial Documents**
+柿本源心、栁澤篤（京都大学）
+
 学習結果や、詳しい研究内容に関しては、以下のブログを参照してください。
 
 - [HuggingFace Collection](https://huggingface.co/collections/Yana/compass)
@@ -230,6 +237,10 @@ python eval/gsm8k/eval_gsm8k.py \
 - **データセットキャッシュ**: 学習スクリプトはトークン化されたデータを`.pkl`ファイルとしてキャッシュします。データセットが変更された場合はキャッシュファイルを削除してください。
 - **スクレイピング**: スクレイピングスクリプトには遅延（0.5-1.0秒）が組み込まれています。サーバー過負荷を避けるため削減しないでください。これらのスクリプトには構文上の問題がある可能性があります。
 - **開発環境**: `python3`ではなく`python`をプライマリコマンドとして使用します（Windows開発環境）。
+
+## 貢献
+
+研究全体の方向性は2人で決定しました。柿本源心が Phase 2 のデータセット作成とファインチューニングを担当し、栁澤篤がそれ以外のすべての実験（Phase 1・3 のデータセット作成とファインチューニング）を行い、評価、論文執筆を主導しました。
 
 ## ライセンス
 
